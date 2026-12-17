@@ -3,7 +3,7 @@
 
 package:
   name: r-hardhat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cf9a30328c6df8938525cba93f97962a4be67376493ddc90f27a6d3b36a1b6ec
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
